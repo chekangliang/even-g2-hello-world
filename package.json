@@ -1,0 +1,20 @@
+{
+  "name": "hello-even",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "pack": "npm run build && evenhub pack app.json dist -o hello-even.ehpk",
+    "qr": "evenhub qr -i $(ipconfig getifaddr en0) -p 5173"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "^0.0.10"
+  }
+}
